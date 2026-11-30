@@ -1,0 +1,131 @@
+/* Tema UMBID (th2) - mode ringkas: warna & huruf asli tetap, hanya kerapatan tata letak */
+:root{--sbw:208px;--stkh:0px}
+html.sbc{--sbw:60px}
+@media(max-width:860px){:root,html.sbc{--sbw:0px}}
+
+/* ---------- sidebar ---------- */
+#sb{padding:10px 8px!important}
+.sbt{padding:2px 4px 10px!important;min-height:30px!important}
+#sb .ni{padding:7px 9px!important;gap:10px!important;font-size:13px!important;border-radius:8px!important}
+#sb svg{width:18px!important;height:18px!important}
+.sgl{padding:10px 9px 3px!important;font-size:10px!important}
+.sbb{padding-top:6px!important;margin-top:6px!important}
+
+/* ---------- area utama ---------- */
+main{max-width:1400px!important;padding-left:max(14px,env(safe-area-inset-left,0px))!important;padding-right:max(14px,env(safe-area-inset-right,0px))!important;padding-bottom:24px!important}
+.vw{max-width:1400px!important;padding:14px max(14px,env(safe-area-inset-right,0px)) 32px max(14px,env(safe-area-inset-left,0px))!important}
+.stk{padding:10px 0 2px!important;margin:0 0 4px!important}
+h1{font-size:19px!important;gap:8px!important}h1 .lg{height:20px!important}
+.sub{margin-top:1px!important;font-size:12px!important}
+.stk .gfb,.gfb{margin:6px 0 0!important;gap:5px!important}
+.tp{gap:8px!important}.tp label{font-size:12px!important}
+.tp select,select{padding:4px 8px!important}
+.vh{margin-bottom:10px!important;gap:8px!important}.vh h2{font-size:21px!important}.vs{font-size:12.5px!important;margin-top:1px!important}
+
+/* ---------- KPI ---------- */
+.kp{gap:8px!important;margin:6px 0 10px!important}
+.kp .kt{padding:9px 12px!important;gap:1px!important;border-radius:11px!important}
+.kt .kl{font-size:11.5px!important}
+.kt b{font-size:22px!important;margin:1px 0 0!important}
+.kt .ks{font-size:11.5px!important;min-height:0!important}
+.mb{margin-top:5px!important;height:3px!important}
+.kt.hero{padding:12px 16px!important}
+.kt.hero .hn{font-size:46px!important;margin:2px 0 2px!important}
+.hst{font-size:15px!important}.hsub{font-size:11.5px!important;margin-top:0!important}
+.dots{margin-top:8px!important;gap:4px!important}.dots i{width:9px!important;height:9px!important}
+
+
+/* ---------- kartu project ---------- */
+.cards.cards{padding:8px 12px 12px!important;margin:0 -12px!important;gap:9px!important}
+.cards.cards .card{min-height:0!important;padding:11px 12px!important;gap:4px!important;flex-basis:clamp(176px,16%,206px)!important;border-radius:11px!important}
+.cards.cards .card.on{zoom:1.06!important;flex-basis:228px!important}
+.card h3{font-size:13.5px!important}
+.ch{gap:6px!important}.cn{gap:3px!important}
+.ring{width:38px!important;height:38px!important}.ring::before{inset:4px!important}.ring b{font-size:10.5px!important}
+.cp{font-size:11.5px!important}.cs{margin-top:0!important}
+.cg2{padding-top:3px!important}.cd{font-size:20px!important}.cg2 small{font-size:11px!important;margin-top:1px!important}
+.cpt{gap:4px!important;margin:2px 0 0!important}.cpt div{font-size:11px!important}.cpt u{height:4px!important;margin-top:2px!important}
+.smy{gap:5px!important;width:70px!important}.sm{row-gap:2px!important;font-size:10px!important}.sm b{font-size:13.5px!important}
+.tag{padding:1px 8px!important;font-size:11px!important}
+.gt{font-size:10.5px!important;padding:0 7px!important}
+.cx{margin-top:3px!important;padding:2px 9px!important;font-size:11.5px!important}
+
+/* ---------- toolbar & tombol ---------- */
+.gh{margin:10px 0 6px!important;gap:6px 8px!important}
+.sh{margin:0 0 6px!important}
+.chip{padding:4px 11px!important;font-size:12px!important}
+.gh .chip{padding:4px 11px!important}
+button.eb{padding:5px 11px!important;font-size:13px!important}
+.eb.sm{padding:3px 9px!important;font-size:12px!important}
+.tb{margin:0 0 6px!important;gap:5px!important}
+.lgi{gap:3px 10px!important;font-size:11.5px!important}
+.kf{margin-bottom:10px!important;gap:5px!important}
+.lp.lc{padding:5px 10px!important;margin:0 0 8px!important}
+
+/* ---------- gantt / tabel task ---------- */
+.wrap{max-height:76vh!important;border-radius:11px!important}
+.g:not(.nx) .r{min-height:36px!important;grid-template-columns:240px 1fr!important}
+.g:not(.nx) .r>div:first-child{padding:5px 10px!important}
+.g.nx .r>div:first-child{padding:6px 12px!important}
+.r{min-height:32px!important}
+.ph{padding:5px 12px!important;font-size:12px!important}
+.tr .b{top:9px!important;height:16px!important;border-radius:5px!important}
+.hd .tr{height:28px!important}.r.hd{min-height:28px!important}.hd .m{font-size:10.5px!important;padding:2px 4px!important}
+.hd .td::after{bottom:2px!important;font-size:10px!important;padding:0 6px!important}
+.gn{font-size:13px!important}.g:not(.nx) .r small,.ti .tn small,.r small{font-size:11px!important}
+.ti{gap:10px!important}.ti .tn b{font-size:13px!important}.pgc{font-size:12px!important;gap:6px!important}.dts{font-size:11.5px!important}.hh{font-size:11px!important}
+.bar{height:5px!important}
+
+/* ---------- panel detail ---------- */
+.gw.hasd{grid-template-columns:minmax(0,1fr) 310px!important;column-gap:10px!important}
+.dp{padding:12px 14px!important;border-radius:12px!important}
+.dp h3{font-size:16px!important;margin:0 26px 6px 0!important}
+.dpg{gap:12px!important;padding:9px!important;margin:0 0 10px!important}
+.dpg .ring{width:52px!important;height:52px!important}
+.dgr{gap:4px!important}.dc small{width:96px!important;font-size:11.5px!important}.dc b{font-size:12.5px!important}
+.di{margin-bottom:7px!important;font-size:13px!important}
+.pd label{margin-bottom:6px!important}.pd input,.pd select,.pd textarea{padding:4px 7px!important}
+
+/* ---------- beranda ---------- */
+.hm{gap:12px!important}.hmL,.hmR{gap:12px!important}
+.hmk4{gap:8px!important}
+.hmk{padding:9px 12px!important;border-radius:11px!important}.hmk small{font-size:11.5px!important}.hmk b{font-size:24px!important}.hmk span{font-size:11px!important}
+.hmc{padding:11px 13px!important;border-radius:12px!important}
+.hmh{margin-bottom:6px!important}.hmh h3{font-size:14px!important}
+.hmt li{padding:6px 0!important;gap:8px!important}.hmx>span{font-size:13px!important}
+.hma li>button{padding:6px 4px!important}
+.hmf{margin-bottom:6px!important}.hmf input{padding:5px 9px!important}
+.hmt0{font-size:36px!important}.hmtl{margin-top:8px!important}
+.bph{width:120px!important}
+
+/* ---------- kanban ---------- */
+.kb{gap:9px!important}
+.kcol{padding:8px!important;border-radius:12px!important}.kcol h3{margin:0 3px 7px!important;font-size:12.5px!important}
+.kl{gap:6px!important;min-height:60px!important}
+.kc{padding:7px 9px!important;border-radius:9px!important}.kn{font-size:12.5px!important}.kmt{margin-top:4px!important;font-size:11px!important}.kbar{margin-top:5px!important}
+
+/* ---------- raid, issue, team ---------- */
+.rdt,.ist{gap:8px!important;margin-bottom:10px!important}
+.rdk{padding:8px 12px!important}.rdk b{font-size:22px!important}
+.rdtb th,.istb th,.tmt th{padding:7px 10px!important}
+.rdtb td,.istb td,.tmt td{padding:7px 10px!important}
+.isla{padding:8px 12px!important;margin-bottom:8px!important;gap:10px!important}
+
+/* ---------- roadmap & laporan ---------- */
+.rmu{gap:8px!important;margin-bottom:10px!important}.rmc{padding:7px 10px!important;min-width:140px!important}.rmc b{font-size:15px!important}
+.rmr{height:42px!important}.rml{padding:5px 10px!important;width:180px!important}.rmb{top:14px!important;height:14px!important}.rms{top:16px!important}.rgo{top:15px!important}.rgl{top:13px!important}
+.rpg{gap:10px!important}.rpc{padding:11px 13px!important}.rpp{margin:7px 0 3px!important}.rps h4{margin:7px 0 2px!important}.rps ul{font-size:12.5px!important;line-height:1.45!important}
+
+/* ---------- sticky & catatan ---------- */
+.tdf{margin-bottom:12px!important;gap:6px!important}
+.tdb{gap:10px!important}.tdc{padding:8px 8px 10px!important}.tdl{gap:9px!important}
+.sn{padding:13px 10px 8px!important}.snt{font-size:13px!important}
+.nt{gap:12px!important}.ntl{padding:10px!important}.nte{padding:12px 14px!important;min-height:360px!important}
+.ni2{padding:7px 9px!important}
+
+/* ---------- dialog ---------- */
+.nmb{padding:14px 16px!important}.nmb label{margin-bottom:8px!important}
+.hxhd{padding:12px 14px 6px!important}#hxc{padding:0 14px 16px!important}.hxi{padding:8px 0!important}
+
+@media(max-width:900px){.kp{grid-template-columns:1fr 1fr 1fr!important}}
+@media(max-width:640px){.kp{grid-template-columns:1fr 1fr!important}.kt.hero .hn{font-size:40px!important}.cards.cards .card{flex-basis:72%!important}}
